@@ -1,20 +1,22 @@
 """Grandma's one-liner text, written to /output/entry.txt.
 
 The magnet, unlike some people, shows up every day.
+Grandma accepts calls, visits, and casserole dishes.
 """
 
-import pathlib
+from pathlib import Path
 
 TEXT = (
-    "Sweetheart, I put your photo on my fridge, next to the grandkids "
-    "who call. The magnet is holding up better than you."
+    "Your photo is still on my fridge, sweetie; the magnet is "
+    "holding up better than you are."
 )
 
 
 def main():
-    target = pathlib.Path("/output/entry.txt")
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(TEXT, encoding="utf-8")
+    out = Path("/output")
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "entry.txt").write_text(TEXT, encoding="utf-8")
 
 
-main()
+if __name__ == "__main__":
+    main()
