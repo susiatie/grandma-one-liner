@@ -1,4 +1,7 @@
-"""Grandma's one-liner text, written to /output/entry.txt."""
+"""Grandma's one-liner text, written to /output/entry.txt.
+
+The magnet, unlike some people, shows up every day.
+"""
 
 import pathlib
 
